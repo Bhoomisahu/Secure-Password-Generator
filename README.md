@@ -19,15 +19,16 @@ A Python-based desktop application that generates secure and customizable passwo
 - Works offline.
 
 
+
 ## Application Screenshots
 
 ### Dark Mode
 
-![Dark Mode](dark-mode.png)
+![Dark Mode](dark-mode.png.png)
 
 ### Light Mode
 
-![Light Mode](light-mode.png)
+![Light Mode](light-mode.png.png)
 
 
 
